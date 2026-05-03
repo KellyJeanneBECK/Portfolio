@@ -17,6 +17,33 @@ h1 {
   border-bottom: 2px solid var(--text);
 }
 
+.hero-banner {
+  overflow: hidden;
+  display: flex;
+  gap: 5vw;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid var(--text);
+}
+
+.hero-banner p {
+  font-family: "Josefin Slab", serif;
+  font-size: 1.75rem;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  min-width: 100%;
+  animation: banner-scroll 120s linear infinite;
+}
+
+@keyframes banner-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+
 .hero-content {
   height: 100%;
   padding: 2rem 5vw;
@@ -30,7 +57,7 @@ h1 {
   background-size: 40px 40px;
 
   /* Infinite scroll animation */
-  animation: infinite-grid 10s linear infinite;
+  animation: infinite-grid 6s linear infinite;
 }
 
 @keyframes infinite-grid {
@@ -51,4 +78,18 @@ h1 {
 
 .hero-picture {
   width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .hero-banner p {
+    font-size: 2.25rem;
+  }
+
+  .hero-content h2 {
+    font-size: 6rem;
+  }
+
+  .hero-picture {
+    width: 60%;
+  }
 }
