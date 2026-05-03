@@ -1,5 +1,6 @@
 import "../styles/Hero.css";
 import portfolioPicture from "../assets/portfolio-picture.svg";
+import NavLinks from "../components/NavLinks";
 
 const Hero = () => {
   const currentYear = new Date().getFullYear();
@@ -24,6 +25,7 @@ const Hero = () => {
           src={portfolioPicture}
           alt="Image de profile portfolio"
         />
+        <NavLinks navStyle="hero-links" separator="." />
       </section>
     </section>
   );

@@ -21,6 +21,7 @@
 :root {
   --text: #050517;
   --bg: #eaeaea;
+  --links: #780116;
 }
 
 * {
@@ -33,4 +34,8 @@
 
 body {
   background-color: var(--bg);
+}
+
+ul {
+  list-style: none;
 }

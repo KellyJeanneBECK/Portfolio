@@ -5,7 +5,7 @@
 .hero-header {
   display: flex;
   justify-content: space-between;
-  padding: 1rem 5vw 0.5rem 5vw;
+  padding: 1rem 5vw 0.5rem;
   border-bottom: 2px solid var(--text);
 }
 
@@ -80,7 +80,20 @@ h1 {
   width: 100%;
 }
 
+.hero-links {
+  display: none;
+}
+
+/* -- TABLETTE - MEDIA QUERIES --*/
 @media screen and (min-width: 768px) {
+  .hero-header {
+    padding: 1rem 24px 0.5rem;
+  }
+
+  h1 {
+    padding: 0.5rem 24px;
+  }
+
   .hero-banner p {
     font-size: 2.25rem;
   }
@@ -91,5 +104,48 @@ h1 {
 
   .hero-picture {
     width: 60%;
+  }
+}
+
+/* -- DESKTOP - MEDIA QUERIES --*/
+@media screen and (min-width: 1024px) {
+  .hero-banner p {
+    font-size: 2.5rem;
+  }
+
+  .hero-content {
+    display: grid;
+    gap: 5%;
+    grid-template-columns: 60% 35%;
+    grid-template-rows: repeat(2, auto);
+  }
+
+  .hero-content h2 {
+    font-size: 8rem;
+  }
+
+  .hero-picture {
+    width: 100%;
+    grid-area: 1 / -2 / -1 / -1;
+  }
+
+  .hero-links {
+    display: block;
+  }
+
+  .hero-links a {
+    font-family: "Oooh Baby", cursive;
+    color: var(--links);
+    text-decoration: none;
+    font-size: 4.5rem;
+  }
+
+  .hero-links li {
+    width: fit-content;
+    transition: all 0.75s ease;
+  }
+
+  .hero-links li:hover {
+    transform: skew(-15deg) translateX(5vw);
   }
 }
